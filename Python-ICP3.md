@@ -10,13 +10,14 @@ In this lesson, we will review Object Oriented Python and NumPy package.Classes 
 
 Object Oriented concepts (classes, constructors, inheritance etc.)
 
-1. Create a class Employee and then do the following
+* Create a class Employee and then do the following
 
 * Create a data member to count the number of Employees
 
 * Create a constructor to initialize name, family, salary, department
 
-* Create a function to average salaryCreate a Fulltime Employeeclass and it should inherit the properties of Employee class.
+* Create a function to average salary
+****Create a Fulltime Employeeclass and it should inherit the properties of Employee class.
 
 * Create the instances of Fulltime Employeeclass and Employee class and call their member functions.
 
