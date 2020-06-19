@@ -66,4 +66,4 @@ d. Advanced concept related to machine learning algorithm like overfitting, unde
 
 ![](https://github.com/Harun2703/Python/blob/master/ICP-4/Outputs/Question3/svm_output.png)
 
-**With observations from the output accuracies of Question 2 and Question 3 we can justify that SVM got better accuracy than Naïve Bayes because the support vector machine i.e SVM with Linear Kernel always achieves best accuracy.**
+**With observations from the output accuracies of Question 2 and Question 3 we can justify that SVM got better accuracy than Naïve Bayes because the support vector machine i.e SVM  looks at the interactions between them to a certain degree whereas Gaussian NB takes all the features as independent.**
