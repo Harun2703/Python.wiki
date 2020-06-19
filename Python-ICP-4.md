@@ -2,10 +2,16 @@
 
 **ClassID : 15**
 
-**Lesson Overview:**In this lesson we got introduced
+**Lesson Overview:**
+
+In this lesson we got introduced
+
 a.Classification.
+
 b. Classification algorithm
-c. Scikit learn. 
+
+c. Scikit learn.
+ 
 d. Advanced concept related to machine learning algorithm like overfitting, underfitting, cross validation, evaluation for clustering methods.
 
 **In class programming:**
@@ -60,5 +66,5 @@ d. Advanced concept related to machine learning algorithm like overfitting, unde
 
 ![](https://github.com/Harun2703/Python/blob/master/ICP-4/Outputs/Question3/svm_output.png)
 
-With observations from the output accuracies of Question 2 and Question 3 we can justify that SVM got better accuracy than 
-Naïve Bayes because 
+**With observations from the output accuracies of Question 2 and Question 3 we can justify that SVM got better accuracy than **
+**Naïve Bayes because the support vector machine i.e SVM with Linear Kernel always achieves best accuracy.**
