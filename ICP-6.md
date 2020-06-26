@@ -32,7 +32,7 @@ KMeans Clustering and Data Analysis
 
 ![](https://github.com/Harun2703/Python/blob/master/icp-6/Output-Screenshots/ICP-6(3).png)
 
-![](https://github.com/Harun2703/Python/blob/master/icp-6/Output-Screenshots/ICP-6(4).png)
+![](https://github.com/Harun2703/Python/blob/master/icp-6/Output-Screenshots/icp.png)
 
 ![](https://github.com/Harun2703/Python/blob/master/icp-6/Output-Screenshots/ICP-6(5).png)
 
