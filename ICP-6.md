@@ -43,3 +43,18 @@ KMeans Clustering and Data Analysis
 ![](https://github.com/Harun2703/Python/blob/master/icp-6/Output-Screenshots/ICP-6(8).png)
 
 ![](https://github.com/Harun2703/Python/blob/master/icp-6/Output-Screenshots/ICP-6(9).png)
+
+**Bonuspoints**
+
+**1.Apply kmeans algorithm on the PCA result and report your observation if the score improved or not?**
+
+**a.You can try different variation like PCA+KMEANS , SCALING+PCA+KMEANS. **
+
+![](https://github.com/Harun2703/Python/blob/master/icp-6/Output-Screenshots/pca%2Ckmeans.png)
+
+![](https://github.com/Harun2703/Python/blob/master/icp-6/Output-Screenshots/kmeans%2Cscaling%2Cpca.png)
+
+**2.Visualize the clustering.**
+
+![](https://github.com/Harun2703/Python/blob/master/icp-6/Output-Screenshots/Visualised%20output.png)
+
