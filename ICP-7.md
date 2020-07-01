@@ -28,6 +28,13 @@ c) Again we used an argument 'stop_words='english' and calculated the accuracy.
 
 ![](https://github.com/Harun2703/Python/blob/master/ICP-7/Screenshots/output1.png)
 
+We got accuracy of 
+
+a)SVM as 89.01
+
+b)Bigram as 87.75
+
+c)Stop:words as 90.68
 
 **Task 2: Implementing NLP features:**
 
