@@ -26,6 +26,10 @@ a.Add more Dense layers to the existing code and check how the accuracy changes.
 
 2.Change the data source to Breast Cancer dataset * available in the source folder and make required changes.
 
+from sklearn.preprocessing import Standard 
+
+Scalersc =StandardScaler()
+
 ******Source Code:******
 
 ![](https://github.com/Harun2703/Python/blob/master/Deep%20Learning/ICP-1/Screenshots/3.png)
