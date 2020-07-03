@@ -46,8 +46,8 @@ Scalersc =StandardScaler()
 
 ![](https://github.com/Harun2703/Python/blob/master/Deep%20Learning/ICP-1/Screenshots/5.png)
 
-![](https://github.com/Harun2703/Python/blob/master/Deep%20Learning/ICP-1/Screenshots/1.2.PNG)
-
 **Output:**
 
 ![](https://github.com/Harun2703/Python/blob/master/Deep%20Learning/ICP-1/Screenshots/6.png)
+
+![](https://github.com/Harun2703/Python/blob/master/Deep%20Learning/ICP-1/Screenshots/1.2.PNG)
