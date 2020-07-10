@@ -14,7 +14,7 @@ In this lesson, we discussed about Neural Network, Back propagation, Activation 
 
 2.plot one of the images in the test data, and then do inferencing to check what is the prediction of the model on that single image in the test data
 
-3.We had used 2 hidden layers and Relu activation. Try to change the number of hidden layer and the activation to tanh or sigmoid and see what happens
+3.Add hidden layers and Relu activation. Try to change the number of hidden layer and the activation to tanh or sigmoid and see what happens
 
 4.Run the same code without scaling the images, how the accuracy changes?
 
