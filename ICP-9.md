@@ -6,7 +6,7 @@
 
 **Lesson Overview:**
 
-In this lesson, we are going to discuss Neural Network, Back propagation, Activation Function,Linear Regression, Cost/Loss Functions, Gradient Descent (Optimization Algorithm) and Learning Rate.
+In this lesson, we discussed about Neural Network, Back propagation, Activation Function,Linear Regression, Cost/Loss Functions, Gradient Descent (Optimization Algorithm) and Learning Rate.
 
 **In class programming:**
 
