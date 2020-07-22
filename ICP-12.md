@@ -22,11 +22,6 @@ In this lesson, we are going to discuss types of ANNs and Recurrent Neural Netwo
 
 2.Apply GridSearchCV on the source code provided in the class
 
-3.Apply the code on spam data set available in the sourcecode (text classification on the spam.csvdata set)
-
-****Bonus**
-
-Visualize Loss and Accuracy on the Tensorboard
 
 **SourceCode and Output:**
 
@@ -43,6 +38,15 @@ Visualize Loss and Accuracy on the Tensorboard
 ![](https://github.com/Harun2703/Python/blob/master/ICP-12/Outputs/6.png)
 
 ![](https://github.com/Harun2703/Python/blob/master/ICP-12/Outputs/7.png)
+
+3.Apply the code on spam data set available in the sourcecode (text classification on the spam.csvdata set)
+
+****Bonus**
+
+Visualize Loss and Accuracy on the Tensorboard
+
+
+**The accuracy we got is 98.04%**
 
 ![](https://github.com/Harun2703/Python/blob/master/ICP-12/Outputs/8.png)
 
